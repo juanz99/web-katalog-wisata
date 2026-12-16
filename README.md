@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# KatalogWisata.id — Katalog Wisata Nusantara
 
-## Getting Started
+Aplikasi web modern bertema katalog destinasi wisata Indonesia yang dibangun menggunakan **Next.js 16 (App Router)**, **Tailwind CSS**, **shadcn/ui**, **Motion**, dan **Lucide React** sebagai luaran Praktikum Pemrograman Web (IFRWP5151).
 
-First, run the development server:
+**Live Deployment (Vercel):** [https://web-katalog-wisata.vercel.app]  
+**Laporan Pengujian Black-Box:** [TESTING.md]
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 1. Fitur Utama Aplikasi
+- **Hero Section Modern:** Tampilan tema gelap (*Dark Mode*) dengan efek sorotan cahaya **Spotlight** ala Aceternity UI.
+- **Kartu Destinasi Interaktif:** Daftar destinasi wisata unggulan menggunakan komponen `Card` dan `Badge` dari `shadcn/ui` yang dilengkapi animasi hover **Motion** (`AnimatedCard`).
+- **Filter Kategori:** Penyaringan destinasi secara langsung berdasarkan kategori (`Semua`, `Pegunungan`, `Bahari`, `Konservasi`).
+- **Modal Detail Destinasi:** Pop-up interaktif yang menampilkan deskripsi lengkap, lokasi, jam operasional, dan kisaran harga tiket masuk.
+- **Desain Responsif:** Menyesuaikan tampilan desktop maupun perangkat mobile.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 2. Teknologi yang Digunakan (Tech Stack)
+- **Framework:** Next.js 16 (App Router, React 19, TypeScript)
+- **Styling & UI:** Tailwind CSS, shadcn/ui, Aceternity UI Style (`Spotlight`, `AnimatedCard`)
+- **Animasi & Ikon:** Motion (`motion/react`), Lucide React
+- **Deployment:** Vercel Cloud Platform
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 3. Panduan Instalasi Lokal
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Pastikan komputer Anda sudah terpasang **Node.js (v18 atau terbaru)** dan **Git**.
 
-## Learn More
+1. Clone repositori ini ke komputer lokal:  
+   `git clone [https://github.com/juanz99/web-katalog-wisata.git]`
+2. Masuk ke direktori proyek:  
+   `cd web-katalog-wisata`
+3. Instal seluruh dependensi proyek:  
+   `npm install`
+4. Jalankan server pengembangan (development):  
+   `npm run dev`
+5. Buka browser dan akses `http://localhost:3000`.
+6. *(Opsional)* Untuk menguji mode production di lokal, jalankan:  
+   `npm run build` lalu `npm run start`
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 4. Batasan Sistem (System Limitations)
+- Data destinasi wisata masih bersifat statis di sisi klien (*frontend-only*) dan belum terhubung ke basis data eksternal.
+- Belum mendukung fitur pencarian kata kunci (*search bar*) maupun halaman admin untuk tambah/ubah/hapus data destinasi.
